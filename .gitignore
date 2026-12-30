@@ -1,0 +1,12 @@
+*.sav
+*.zip
+*.mp4
+*.dll
+*.exe
+*.jsonl
+__pycache__/
+*.pyc
+node_modules/
+/tmp/
+/kit*/
+.env*
